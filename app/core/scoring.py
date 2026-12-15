@@ -1,4 +1,4 @@
-from typing import Dict, Any, List
+from typing import Dict, Any, List, Optional
 
 VERDICT_LIKELY_FALSE = "Likely False"
 VERDICT_DISPUTED = "Disputed"

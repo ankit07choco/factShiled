@@ -5,6 +5,15 @@ import re
 from datetime import date
 from difflib import SequenceMatcher
 from typing import List, Dict, Any, Optional
+from pathlib import Path
+
+try:
+    import chromadb
+    from chromadb.utils import embedding_functions
+    CHROMADB_AVAILABLE = True
+except ImportError:
+    CHROMADB_AVAILABLE = False
+
 import requests
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
